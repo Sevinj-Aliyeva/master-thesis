@@ -1,0 +1,81 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+models.txt
+models.local.txt
+
+# Raw data, downloaded reports, and generated outputs
+data/inputs/**
+!data/inputs/
+!data/inputs/README.md
+data/inputs_orig/**
+!data/inputs_orig/
+!data/inputs_orig/README.md
+data/outputs/**
+!data/outputs/
+!data/outputs/README.md
+data/logs/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.db
+
+# Large binary documents
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Office temporary files
+~$*
+*.tmp
+
+# Quarto / thesis build artifacts
+.quarto/
+_freeze/
+*_files/
+*.html
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp

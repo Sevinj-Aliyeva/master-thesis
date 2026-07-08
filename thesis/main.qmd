@@ -1,0 +1,226 @@
+---
+title: "AI-Assisted Compliance Analysis in Finance"
+author: "Author Name"
+date: "2026"
+format:
+  pdf:
+    documentclass: report
+    pdf-engine: xelatex
+    mainfont: "Times New Roman"
+    fontsize: 12pt
+    papersize: a4
+    geometry:
+      - margin=1in
+    linestretch: 1.5
+    toc: true
+    toc-title: "Table of Contents"
+    number-sections: true
+    colorlinks: true
+    include-in-header:
+      text: |
+        \usepackage{fancyhdr}
+        \pagestyle{fancy}
+        \fancyhf{}
+        \fancyfoot[C]{\thepage}
+        \renewcommand{\headrulewidth}{0pt}
+        \pagenumbering{arabic}
+editor: source
+---
+
+# Abstract {.unnumbered}
+
+This thesis evaluates the extent to which public disclosures by banks provide evidence of AI governance readiness in relation to selected EU AI Act dimensions. It develops an AI Act-based disclosure index and applies a large language model scoring approach to assess publicly available documents.
+
+This thesis does not assess internal AI compliance directly. Instead, it evaluates the extent to which public disclosures provide evidence of governance readiness in relation to selected EU AI Act dimensions.
+
+\newpage
+
+# Chapter 1: Introduction
+
+## Purpose
+
+This chapter explains why AI governance in banks matters and why public disclosure is worth studying.
+
+## Background
+
+Banks increasingly use artificial intelligence across operational, analytical, and customer-facing activities. At the same time, regulatory pressure around AI governance is increasing, particularly in the European Union through the EU AI Act and related supervisory expectations.
+
+## Problem
+
+Banks may already use or govern AI internally, but public disclosure about AI governance practices is uneven. Some banks provide detailed information about risk management, accountability, and oversight, while others disclose little evidence that can be assessed externally.
+
+## Research Gap
+
+Existing studies discuss AI governance and responsible AI in financial institutions, but fewer studies measure disclosure readiness systematically using large language models. This creates an opportunity to assess whether LLMs can support structured analysis of AI governance disclosure across banks.
+
+## Research Questions
+
+1. To what extent do banks publicly disclose evidence of AI governance readiness in relation to selected EU AI Act dimensions?
+2. Which AI governance dimensions are most and least visible in public disclosures?
+3. Can large language models support systematic scoring of AI governance disclosure readiness?
+4. What are the limitations of using LLMs for disclosure-based assessment?
+
+## Contribution
+
+This thesis contributes an AI Act-based disclosure index and an LLM-assisted scoring approach for evaluating public evidence of AI governance readiness in banks.
+
+## Scope and Limitations
+
+This thesis does not assess internal AI compliance directly. Instead, it evaluates the extent to which public disclosures provide evidence of governance readiness in relation to selected EU AI Act dimensions. The analysis is therefore limited by the availability, quality, and specificity of public documents.
+
+# Chapter 2: Regulatory and Literature Background
+
+## Purpose
+
+This chapter builds the academic and regulatory foundation for the thesis.
+
+## EU AI Act Overview
+
+This section introduces the EU AI Act and explains its relevance for AI governance in financial institutions. It focuses on selected governance dimensions that can be assessed through public disclosure.
+
+## AI Governance in Financial Institutions
+
+This section reviews how banks govern AI systems, including risk management, accountability, internal control, and model oversight.
+
+## Public Disclosure and Regulatory Readiness
+
+This section discusses public disclosure as a signal of governance readiness. It explains why external reporting may provide partial evidence of how institutions prepare for regulatory expectations.
+
+## LLMs as Tools for Text-Based Assessment
+
+This section reviews the use of large language models for analyzing documents, extracting governance evidence, and supporting structured scoring.
+
+## Limitations of Automated Scoring
+
+This section discusses the risks of automated scoring, including hallucination, inconsistent interpretation, prompt sensitivity, and limited access to internal organizational practices.
+
+## AI Act-Based Governance Dimensions
+
+The scoring index connects the EU AI Act to the following disclosure dimensions:
+
+1. Transparency
+2. Risk management
+3. Data governance
+4. Documentation
+5. Human oversight
+6. Accountability
+7. Monitoring
+8. Incident management
+
+# Chapter 3: Methodology
+
+## Purpose
+
+This chapter explains exactly how the thesis measures AI governance disclosure readiness.
+
+## Research Design
+
+The thesis uses a disclosure-based research design. Public documents from selected banks are evaluated against an AI Act-based governance index using an LLM-assisted scoring procedure.
+
+## Bank Sample Selection
+
+This section explains how banks are selected for the sample, including the inclusion criteria, geographic scope, and any constraints related to document availability.
+
+## Document Collection
+
+This section describes the types of public documents collected, such as annual reports, sustainability reports, risk reports, AI principles, governance reports, and other relevant disclosures.
+
+## Development of the Scoring Index
+
+This section explains how the scoring index is developed from selected EU AI Act dimensions. The index should define each dimension clearly and specify what counts as strong, partial, weak, or absent disclosure evidence.
+
+## LLM Scoring Procedure
+
+This section explains how the LLM is used to score each bank's disclosures. It should describe the prompt structure, scoring scale, evidence extraction process, and output format.
+
+## Manual Validation
+
+This section explains how selected LLM scores are checked manually to evaluate whether the model's assessments are supported by the source documents.
+
+## Reliability Checks
+
+This section describes reliability checks such as repeated scoring, prompt consistency checks, inter-rater comparison if available, or manual review of borderline cases.
+
+## Limitations
+
+This section discusses methodological limitations, including reliance on public disclosure, possible LLM interpretation errors, document selection bias, and limits to generalizability.
+
+# Chapter 4: Results
+
+## Purpose
+
+This chapter presents the findings of the disclosure readiness analysis.
+
+## Overall Readiness Scores by Bank
+
+This section presents the overall AI governance disclosure readiness scores for each bank.
+
+## Scores by Governance Dimension
+
+This section compares disclosure scores across the selected governance dimensions: transparency, risk management, data governance, documentation, human oversight, accountability, monitoring, and incident management.
+
+## Comparison Across Countries or Bank Size
+
+If the data allows, this section compares results across countries, regions, bank size, or other relevant sample characteristics.
+
+## Time Trend
+
+If multiple years of documents are included, this section examines whether disclosure readiness changes over time.
+
+## Most Common Disclosure Gaps
+
+This section identifies the most common areas where banks provide limited or no public evidence of AI governance readiness.
+
+## Examples of Strong and Weak Disclosure Evidence
+
+This section presents examples of stronger and weaker disclosure evidence, while clearly distinguishing between public evidence and actual internal compliance.
+
+# Chapter 5: Discussion
+
+## Purpose
+
+This chapter interprets the results and explains their broader meaning.
+
+## AI Governance Disclosure Maturity
+
+This section discusses what the scores suggest about the maturity of AI governance disclosure in banks.
+
+## Differences Across Governance Dimensions
+
+This section explains why some dimensions may be better disclosed than others. For example, transparency and accountability may appear more frequently in public reports, while incident management or technical monitoring may be less visible.
+
+## Usefulness of LLM Scoring
+
+This section evaluates whether LLM scoring was useful for systematic disclosure assessment.
+
+## Limitations of LLM Scoring
+
+This section discusses where the LLM struggled, such as ambiguous wording, generic governance language, missing evidence, or difficulty distinguishing AI-specific governance from broader digital risk management.
+
+## Implications
+
+This section discusses what the findings mean for banks, regulators, and researchers.
+
+# Chapter 6: Conclusion
+
+## Purpose
+
+This chapter answers the research questions directly.
+
+## Summary of Findings
+
+This section provides a short summary of the main findings.
+
+## Contributions
+
+This section explains the thesis contributions, including the AI Act-based disclosure index and the LLM-assisted scoring approach.
+
+## Limitations
+
+This section summarizes the main limitations of the thesis.
+
+## Future Research
+
+This section proposes future research directions, such as expanding the bank sample, comparing jurisdictions, improving validation methods, or applying multiple LLMs.
+
+# References {.unnumbered}

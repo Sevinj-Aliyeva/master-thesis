@@ -1,0 +1,6 @@
+# Copy this file to models.txt and replace or edit the model IDs.
+# Use Hugging Face model IDs that support chat completion through your chosen provider.
+# Lines starting with # are ignored.
+
+meta-llama/Llama-3.1-8B-Instruct
+mistralai/Mistral-7B-Instruct-v0.3
